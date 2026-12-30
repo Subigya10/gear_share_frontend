@@ -33,5 +33,5 @@ body {
 
 /* The picture on the left of the account pages (public/gear.png) */
 .gear-picture {
-  background: url("/gear.png") bottom center / contain no-repeat;
+  background: url("/gear.png") 
 }
